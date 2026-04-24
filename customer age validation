@@ -1,0 +1,7 @@
+name = input("enter customer name: ")
+age = int(input("enter customer age: "))
+
+if age >= 18:
+    print(name, "is eligible to open a savings account.")
+else:
+    print(name,"is not eligible to open a savings account.")
